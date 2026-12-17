@@ -11,7 +11,7 @@ const introduction = "Design software to maximize the amount of production behav
 
     <Block node={{ style: "h2", anchor: "architecture" }}>Architecture</Block>
     <ul>
-      <li>Separate independently understandable and verifiable domains into independent Zig modules.</li>
+      <li>Separate independently understandable and verifiable domains into independent modules with explicit dependencies.</li>
       <li>Use explicit state machines when behavior depends on event history or ordering.</li>
       <li>Use sans-I/O when behavior depends on external operations.</li>
       <li>Make ownership, lifetimes, invalidation and failure semantics explicit.</li>
